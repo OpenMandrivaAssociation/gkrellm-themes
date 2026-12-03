@@ -1,6 +1,6 @@
 %define name	gkrellm-themes
 %define version	20030129
-%define release	15
+%define release	16
 
 Name:		%{name}
 Version:	%{version}
@@ -8,7 +8,7 @@ Release:	%{release}
 Summary:	Themes for the GKrellM
 License:	GPL
 Group:		Monitoring
-URL:		https://www.muhri.net
+URL:		http://www.muhri.net
 Source:		http://www.muhri.net/gkrellm/GKrellM-Skins.tar.gz
 Requires:	gkrellm >= 0.9.0
 BuildArch:	noarch
